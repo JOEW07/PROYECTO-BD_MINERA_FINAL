@@ -1,0 +1,3 @@
+Dentro de esta carpeta tenemos la base de datos OLTP, donde la cual vamos extraer los datos para nuestra base de datos BI o DataMart
+Ambos Archivos estan en SQL listos para su ejecución, donde el cual el la base de datos que termina DW, es la BI
+Tenemos todos por procidimientos, y tambien el ETL
