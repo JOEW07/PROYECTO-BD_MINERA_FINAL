@@ -5,7 +5,7 @@ Gestión de producción, extracción, ventas e importación mineral
 
 Proyecto final del curso Base de Datos Avanzadas y Big Data (NRC 26043) — Carrera de Ingeniería de Sistemas Computacionales, Facultad de Ingeniería. Período 2026-2.
 
-📌 Descripción
+Descripción
 
 GLORE Perú S.A.C. gestiona de forma fragmentada sus registros de extracción, leyes de mineral y despachos de lotes. Esto retrasa la entrega de información confiable a sus compradores internacionales y genera riesgo de penalidades, sobreventas y pérdida de confianza comercial.
 
@@ -14,9 +14,9 @@ Este proyecto integra dos soluciones complementarias:
 Solución BI: base transaccional (OLTP) en SQL Server, proceso ETL con reglas de calidad, Data Warehouse en esquema estrella y dashboard en Power BI Desktop.
 Solución Big Data: pipeline en PySpark sobre Databricks Community Edition (ingesta, limpieza Silver, agregaciones Gold y persistencia en Delta Lake).
 
-⚠️ Los datos son simulados con fines académicos. No contienen información confidencial ni datos personales reales.
+Los datos son simulados con fines académicos. No contienen información confidencial ni datos personales reales.
 
-🏗️ Arquitectura
+Arquitectura
 CSV / Fuentes  ──►  Big Data (PySpark + Delta Lake)  ──►  JDBC  ──►  Data Mart
                                                                        │
 OLTP (GLORE_PERU) ──► Staging (stg) ──► ETL (etl.sp_Cargar_DW) ──► DW (GLORE_PERU_DW, esquema estrella)
@@ -34,7 +34,7 @@ Se aplica SCD Tipo 2 en DimCliente y DimYacimiento.
 
 Reglas de calidad del ETL (R1–R5): valores numéricos > 0, integridad referencial, ley del mineral entre 0 % y 100 %, detección de duplicados y existencia de clientes. Los registros rechazados se envían a etl.ErrorCarga.
 
-🛠️ Tecnologías
+Tecnologías
 Componente	Herramienta
 OLTP y Data Warehouse	SQL Server 2022 Developer Edition
 Visualización	Power BI Desktop (modo Importar)
@@ -42,7 +42,8 @@ Big Data	Apache Spark / PySpark en Databricks Community Edition
 Almacenamiento	Unity Catalog Volumes y Delta Lake
 Análisis y gráficos	Python (matplotlib / seaborn)
 Control de versiones	Git / GitHub
-📁 Estructura del repositorio
+
+Estructura del repositorio
 PROYECTO-BD_MINERA_FINAL/
 ├── BI/                Scripts SQL: OLTP, Data Warehouse, ETL (GLORE_PERU_DW.sql)
 ├── BIG DATA/          Notebook de Databricks (GLORE_SAC.ipynb) y dataset
@@ -51,7 +52,8 @@ PROYECTO-BD_MINERA_FINAL/
 ├── GUIAS/             Manuales y guías de instalación
 ├── VISUALIZADORES/    Dashboards y gráficos
 └── README.md
-⚙️ Requisitos
+
+Requisitos
 
 Solución BI
 
@@ -61,7 +63,7 @@ Power BI Desktop (64 bits)
 Solución Big Data
 
 Cuenta en Databricks Community Edition
-🚀 Instalación y uso
+Instalación y uso
 1. Clonar el repositorio
 bash
 git clone https://github.com/JOEW07/PROYECTO-BD_MINERA_FINAL.git
@@ -83,7 +85,8 @@ Validación del esquema
 Limpieza Silver (deduplicación, nulos, anomalías temporales, atípicos IQR)
 Agregaciones Gold (toneladas, ley ponderada, metal contenido)
 Persistencia en Delta Lake
-📊 Resultados principales
+
+Resultados principales
 
 Solución BI
 
@@ -96,7 +99,8 @@ Solución Big Data (250 registros, 19 columnas, 5 yacimientos, 4 minerales: oro,
 0 nulos en campos críticos.
 8 anomalías temporales marcadas (dias_a_procesar < 0).
 28 valores atípicos identificados por IQR y conservados para trazabilidad.
-🧪 Experimentos
+
+Experimentos
 
 Los experimentos están en la carpeta EXPERIMENTOS/:
 
