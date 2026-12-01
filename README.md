@@ -135,8 +135,7 @@ Los experimentos están en la carpeta [`EXPERIMENTOS/`](EXPERIMENTOS/):
 
 | N.° | Archivo | Autor | Tema |
 |---|---|---|---|
-| 1 | [Experimentación bd_Gonzalo.pdf](EXPERIMENTOS/Experimentaci%C3%B3n%20bd_Gonzalo.pdf) | Gonzalo Lopez | Experimento con bi y big data
-aumento de volumen de datos |
+| 1 | [Experimentación bd_Gonzalo.pdf](EXPERIMENTOS/Experimentaci%C3%B3n%20bd_Gonzalo.pdf) | Gonzalo Lopez | Experimento con bi y big data aumento de volumen de datos |
 | 2 | [Experimentaciones de Bi Y BigData_Valentin.docx](EXPERIMENTOS/Experimentaciones%20de%20Bi%20Y%20BigData_Valentin.docx) | Valentin Azaña | Comparación del rendimiento de consultas analíticas (BI vs Big Data) |
 | 3 | [Experimento_Alessandro.docx](EXPERIMENTOS/Experimento_Alessandro.docx) | Alessandro Garcia | Producción total por mineral |
 | 4 | [Experimento_Brophy.docx](EXPERIMENTOS/Experimento_Brophy.docx) | Jean Pierre Brophy | Optimización de tiempos de lectura en Big Data (CSV vs Delta) |
